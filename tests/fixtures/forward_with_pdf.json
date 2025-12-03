@@ -1,0 +1,35 @@
+{
+  "id": "msg-123",
+  "payload": {
+    "mimeType": "multipart/mixed",
+    "headers": [
+      { "name": "Subject", "value": "Fwd: CC" },
+      { "name": "From", "value": "sender@example.com" },
+      { "name": "Date", "value": "Mon, 1 Jan 2024 12:00:00 -0500" }
+    ],
+    "parts": [
+      {
+        "mimeType": "multipart/alternative",
+        "parts": [
+          {
+            "mimeType": "text/plain",
+            "body": {
+              "data": "RllJ"
+            }
+          },
+          {
+            "mimeType": "text/html",
+            "body": {
+              "data": "PGh0bWw+PGJvZHk+RllJPC9ib2R5PjwvaHRtbD4="
+            }
+          }
+        ]
+      },
+      {
+        "mimeType": "application/pdf",
+        "filename": "attached.pdf",
+        "body": { "attachmentId": "att-1" }
+      }
+    ]
+  }
+}

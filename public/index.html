@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DocTest</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Gmail → DocRaptor (test)</p>
+          <h1>DocTest</h1>
+          <p class="lede">
+            Loads the latest inbox emails using your existing portfolio-ui Gmail token.
+            Pick one and generate a DocRaptor PDF (test mode) without re-auth.
+          </p>
+        </div>
+        <div class="controls">
+          <button id="refresh-btn" type="button">Refresh</button>
+          <span id="status" class="status"></span>
+        </div>
+      </header>
+
+      <section>
+        <div id="email-list" class="email-list"></div>
+      </section>
+    </main>
+
+    <template id="email-row-template">
+      <article class="email-row">
+        <div class="meta">
+          <div class="subject"></div>
+          <div class="from-date"></div>
+          <div class="type-label"></div>
+        </div>
+        <div class="row-actions">
+          <button class="convert-btn" type="button">Download</button>
+          <span class="row-status"></span>
+        </div>
+      </article>
+    </template>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
